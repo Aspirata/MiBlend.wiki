@@ -16,6 +16,13 @@ Optional:
 
 * Delete Useless Textures - This will delete all useless textures. **USE IT WITH CAUTION** !
 
+* Emissive Blocks Detection Method - Determines what method will be used to detect emissive blocks
+> Automatic - If material emission not equals 0, then material is emissive
+
+> Automatic & Manual - If material emission not equals 0 or material is in Emissive_Materials array, then material is emissive (Set by default)
+
+> Manual - if material is in Emissive_Materials array, then material is emissive
+
 # Environment
 
 ## Create Environment
@@ -28,7 +35,6 @@ Optional:
 
 * Create Clouds - This will **add clouds** above the scene
 * Create Sky - This will **append the sky** from materials.blend and set it as world material
-
 
 ***
 
