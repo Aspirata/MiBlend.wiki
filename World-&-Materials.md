@@ -36,6 +36,16 @@ Optional:
 * Create Clouds - This will **add clouds** above the scene
 * Create Sky - This will **append the sky** from materials.blend and set it as world material
 
+## Recreate Environment
+
+### What is recreate environment and what does it do ?
+
+Recreate Environment can repair your sky or clouds if they're broken or spawn them again if you accidentally deleted them
+
+Optional: 
+
+* Reset Settings
+
 ***
 
 # Materials
@@ -44,6 +54,10 @@ Optional:
 ### What is upgraded materials and what does it do ?
 
 Upgraded Materials - is a feature that **replace one material with another** (By default it replaces world's materials, for example stone, with my materials)
+
+### **Why you shouldn't use Upgrade Materials with built-in materials**
+
+I just got no time to make cool material for every block, so they kinda abandoned and have some old stuff that can break your scene. You still can use Upgrade Materials, but i'd recommend you to replace built-in materials with your custom materials
 
 ### How to make custom upgraded materials ?
 1. Fist of all you need to make your material in Mcblend > Materials > materials.blend
