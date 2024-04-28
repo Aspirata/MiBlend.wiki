@@ -19,9 +19,9 @@ Optional:
 * Emissive Blocks Detection Method - Determines what method will be used to detect emissive blocks
 > Automatic - If material emission not equals 0, then material is emissive
 
-> Automatic & Manual - If material emission not equals 0 or material is in Emissive_Materials array, then material is emissive (Set by default)
+> Automatic & Manual - If material emission not equals 0 or material is in Emissive_Materials array, then material is emissive (Set by default in blender 4.0+)
 
-> Manual - if material is in Emissive_Materials array, then material is emissive
+> Manual - if material is in Emissive_Materials array, then material is emissive (Set by default in blender 3.6)
 
 # Environment
 
