@@ -50,10 +50,10 @@ Optional:
 
 # Materials
 
-## Upgraded Materials
-### What is upgraded materials and what does it do ?
+## Upgrade Materials
+### What is upgrade materials and what does it do ?
 
-Upgraded Materials - is a feature that **replace one material with another** (By default it replaces world's materials, for example stone, with my materials)
+Upgrade Materials - is a feature that **replace one material with another** (By default it replaces world's materials, for example stone, with my materials)
 
 ### **Why you shouldn't use Upgrade Materials with built-in materials**
 
