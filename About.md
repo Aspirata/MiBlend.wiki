@@ -7,3 +7,5 @@ Once a new version of Mcblend is released, it will only receive fixes, all new f
 
 # Compability
 I'll try to support blender 3.6+ as long as I can, but I'd recommend you to use the newest blender version.
+
+I'm using Windows 11, so some features won't work on Linux and MacOS
