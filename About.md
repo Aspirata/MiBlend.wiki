@@ -1,3 +1,12 @@
+# Mcblend
+What's Mcblend ?
+
+## Short Answer:
+It's like Mcprep, but different
+
+## Long Answer:
+Mcblend is a tool that can do some cool stuff, for example it can make your world look better with just one click (PPBR) or it can apply any resource pack to your world or object, including PBR resource packs.
+
 # Release Plan
 Future release plans can be viewed in [projects](https://github.com/Aspirata/Mcblend/projects) or in [milestones](https://github.com/Aspirata/Mcblend/milestones).
 
