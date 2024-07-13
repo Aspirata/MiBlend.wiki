@@ -1,5 +1,8 @@
 #  Welcome to the Mcblend wiki !
 
+> [!WARNING]
+> This wiki is WIP, so some pages may be outdated or lack of information
+
 ## [About Mcblend](https://github.com/Aspirata/Mcblend/wiki/About)
 
 ## Panels:
