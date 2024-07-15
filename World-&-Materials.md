@@ -5,7 +5,7 @@
 Fix World - is a feature that **fixes the world**
 
 Fix World button does:
-1. **Set Alpha hashed** in alpha settings of material, for water it sets alpha blend (Can be changed in Data.py)
+1. **Set Alpha hashed** in alpha settings of material
 2. **Set the right interpolation** for the textures
 3. **Connect alpha** of the textures to Principled BSDF
 4. For blocks that should emit light it **connects texture to the Principled BSDF's emission**
@@ -14,15 +14,11 @@ Optional:
 
 * Backface Culling (Bool) - This will add to Glass and Doors **backface culling** (Can be changed in Data.py), both on cycles and eevee
 
-* Delete Useless Textures - This will delete all useless textures. **USE IT WITH CAUTION** !
+* Delete Useless Textures - This will delete all useless textures.
 
-* Emissive Blocks Detection Method - Determines what method will be used to detect emissive blocks
-> Automatic - If material emission not equals 0, then material is emissive
+* Lazy Biome Color Fix - This will fix gray grass, leaves, water, etc.
 
-> Automatic & Manual - If material emission not equals 0 or material is in Emissive_Materials array, then material is emissive (Set by default in blender 4.0+)
-
-> Manual - if material is in Emissive_Materials array, then material is emissive (Set by default in blender 3.6)
-
+* Use Alpha Blend - This will use alpha blend instead of alpha hashed for some transparent blocks like water (Disabled by default in blender 4.2+)
 # Environment
 
 ## Create Environment
@@ -44,7 +40,7 @@ Recreate Environment can repair your sky or clouds if they're broken or spawn th
 
 Optional: 
 
-* Reset Settings
+* Reset Settings - This will reset settings for the Mcblend Sky group node
 
 ***
 
