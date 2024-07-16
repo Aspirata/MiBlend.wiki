@@ -16,4 +16,4 @@
 > Materials
 
 > Procedural PBR
-- Assets 
+- [Assets](https://github.com/Aspirata/Mcblend/wiki/Assets-(UAS))
