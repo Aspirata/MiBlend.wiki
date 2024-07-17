@@ -51,6 +51,8 @@ Optional:
 
 # Materials
 
+## The main thing of this panel is that it's features are simplified versions of features from other panels (Simplification was done to make the features faster and more universal).
+
 ## Upgrade Materials
 ### What is upgrade materials and what does it do ?
 
