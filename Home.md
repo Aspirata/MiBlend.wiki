@@ -1,12 +1,12 @@
-#  Welcome to the Mcblend wiki !
+#  Welcome to the MiBlend wiki !
 
 > [!WARNING]
 > This wiki is WIP, so some pages may be outdated or lack of information
 
-## [About Mcblend](https://github.com/Aspirata/Mcblend/wiki/About)
+## [About Mcblend](https://github.com/Aspirata/MiBlend/wiki/About)
 
 ## Panels:
-- [World & Materials](https://github.com/Aspirata/Mcblend/wiki/World-&-Materials)
+- [World & Materials](https://github.com/Aspirata/MiBlend/wiki/World-&-Materials)
 > World
 
 > Resource Packs
@@ -16,4 +16,4 @@
 > Materials
 
 > Procedural PBR
-- [Assets](https://github.com/Aspirata/Mcblend/wiki/Assets-(UAS))
+- [Assets](https://github.com/Aspirata/MiBlend/wiki/Assets-(UAS))
