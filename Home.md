@@ -3,7 +3,7 @@
 > [!WARNING]
 > This wiki is WIP, so some pages may be outdated or lack of information
 
-## [About Mcblend](https://github.com/Aspirata/MiBlend/wiki/About)
+## [About MiBlend](https://github.com/Aspirata/MiBlend/wiki/About)
 
 ## Panels:
 - [World & Materials](https://github.com/Aspirata/MiBlend/wiki/World-&-Materials)
