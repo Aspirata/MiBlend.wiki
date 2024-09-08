@@ -14,7 +14,7 @@ You can download the current development version of Mcblend in [Experimental bra
 
 Once a new version of MiBlend is released, it will only receive fixes and maybe some changes or improvements, all new features will be implemented in the next version of MiBlend.
 
-# Compability
+# Compatibility
 I'll try to support blender 3.6+ as long as I can, but I'd recommend you to use the newest blender version.
 
 I'm using Mineways for exporting worlds to blender alpha on Windows 11. So MiBlend will always work on the newest blender version, some features might not work on Linux and MacOS. If other exporters work bad with the MiBlend features, report it on [github issues](https://github.com/Aspirata/MiBlend/issues) or on the [Official MiBlend Discord Server](https://discord.gg/Kf4VsZQz22)
