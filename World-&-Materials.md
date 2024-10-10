@@ -53,17 +53,17 @@ Optional:
 
 ## The main thing of this panel is that it's features are simplified versions of features from other panels (Simplification was done to make the features faster and more universal).
 
-## Upgrade Materials
-### What is upgrade materials and what does it do ?
+## Replace Materials
+### What is Replace Materials and what does it do ?
 
-Upgrade Materials - is a feature that **replace one material with another** (By default it replaces world's materials, for example stone, with my materials)
+Replace Materials - is a feature that **replace one material with another** (By default it replaces world's materials, for example stone, with my materials)
 
-### **Why you shouldn't use Upgrade Materials with built-in materials**
+### **Why you shouldn't use Replace Materials with built-in materials**
 
-I just got no time to make cool material for every block, so they kinda abandoned and have some old stuff that can break your scene. You still can use Upgrade Materials, but i'd recommend you to replace built-in materials with your custom materials
+I just got no time to make cool material for every block, so they kinda abandoned and have some old stuff that can break your scene. You still can use Replace Materials, but i'd recommend you to replace built-in materials with your custom materials
 
 Edit:
-In v0.5.1 all built-in replace materials were hidden, but you still can unhide them by deleting "Dev" from their names
+In v0.5.1 all built-in Replace Materials were hidden, but you still can unhide them by deleting "Dev" from their names
 
 ### How to make custom upgraded materials ?
 1. Fist of all you need to make your material in Mcblend > Materials > Upgraded Materials.blend
