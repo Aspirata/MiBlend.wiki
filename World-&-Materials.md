@@ -62,6 +62,9 @@ Upgrade Materials - is a feature that **replace one material with another** (By 
 
 I just got no time to make cool material for every block, so they kinda abandoned and have some old stuff that can break your scene. You still can use Upgrade Materials, but i'd recommend you to replace built-in materials with your custom materials
 
+Edit:
+In v0.5.1 all built-in replace materials were hidden, but you still can unhide them by deleting "Dev" from their names
+
 ### How to make custom upgraded materials ?
 1. Fist of all you need to make your material in Mcblend > Materials > Upgraded Materials.blend
 1. Then go to Data.py and in Upgrade_Materials_Array write the name of original material that will be replaced, and the name of your material that will replace original material. This is how it should look like: "Original Material Name": "Your Custom Material Name"
