@@ -65,6 +65,6 @@ I just got no time to make cool material for every block, so they kinda abandone
 Edit:
 In v0.5.1 all built-in Replace Materials were hidden, but you still can unhide them by deleting "Dev" from their names
 
-### How to make custom upgraded materials ?
-1. Fist of all you need to make your material in Mcblend > Materials > Upgraded Materials.blend
-1. Then go to Data.py and in Upgrade_Materials_Array write the name of original material that will be replaced, and the name of your material that will replace original material. This is how it should look like: "Original Material Name": "Your Custom Material Name"
+### How to make custom Replace Materials ? (Outdated)
+1. Fist of all you need to make your material in MiBlend > Materials > Replace Materials.blend
+2. Then go to Data.py and in Upgrade_Materials_Array write the name of original material that will be replaced, and the name of your material that will replace original material. This is how it should look like: "Original Material Name": "Your Custom Material Name"
