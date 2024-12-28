@@ -25,6 +25,10 @@ Import Asset ()
 
 ![image](https://github.com/user-attachments/assets/93b8c04e-84c0-4e10-b204-ba2c49028c2e)
 
-- MiBlend v0.6 - UAS v2.1 - 
+- MiBlend v0.6 - UAS v2.1 (Properties Support)
+
+
+![image](https://github.com/user-attachments/assets/8b33e730-66e9-4274-a49c-7e236780dbd0)
+
 - MiBlend Experimental Build v0.6.1 - UAS v2.1.1 (Fixed Some Variables Bugs)
 - MiBlend v0.6.1 - UAS v2.1.2 (Changed Temporal Assets List)
