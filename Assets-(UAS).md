@@ -12,7 +12,7 @@ Reload Assets List - This will reload the assets list (can be used in case the a
 
 Import Asset ()
 
-# History of UAS:
+# History of UAS
 - Mcblend v0.3 - Pre-UAS (Simple Asset System) 
 
 ![image](https://github.com/user-attachments/assets/34e43323-2c3c-424b-b637-fbc1b3f24306)
