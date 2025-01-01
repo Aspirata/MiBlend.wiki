@@ -18,8 +18,6 @@ Optional:
 
 * Lazy Biome Color Fix - This will fix gray grass, leaves, water, etc.
 
-* Use Alpha Blend - This will use alpha blend instead of alpha hashed for some transparent blocks like water (Disabled by default in blender 4.2+)
-
 # Resource Packs
 
 ## Resource Packs List
