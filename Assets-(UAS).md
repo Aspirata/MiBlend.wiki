@@ -32,3 +32,4 @@ Import Asset ()
 
 - MiBlend Experimental Build v0.6.1 - UAS v2.1.1 (Fixed Some Variables Bugs)
 - MiBlend v0.6.1 - UAS v2.1.2 (Changed Temporal Assets List)
+- MiBlend v0.6.1SS - UAS v2.1.3 (Changed the way that global variables are added)
